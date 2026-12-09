@@ -1,0 +1,8 @@
+node_modules/
+dist/
+work/
+Images and models/
+.agents/
+*.log
+.DS_Store
+Thumbs.db

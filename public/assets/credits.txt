@@ -1,0 +1,36 @@
+VIRASAT — CRAFT PHOTOGRAPH NOTES
+================================
+
+These paths name the images used by the website. The WebP copies are optimized display versions of the collected originals where conversion reduced file size. Photographer, source, and reuse terms must be confirmed for the supplied craft photos before public distribution; do not infer permission from a file being in the project folder.
+
+PATAN PATOLA
+- public/images/patola/loom.webp (from PATAN-NA-PATOLA.jpg; WebP display copy)
+- public/images/patola/red-patola.jpg (from images (3).jfif)
+- public/images/patola/purple-patola.jpg (from images (2).jfif)
+
+TODA EMBROIDERY
+- public/images/toda/detail.jpg (from images (4).jfif)
+- public/images/toda/stole.avif (from Stole.avif)
+
+CHAMBA RUMAL
+- public/images/chamba/full.webp (from bc8f43c4-169e-4fd4-a1e6-f43e8c25cbea_2343x2343.jpg; WebP display copy)
+- public/images/chamba/detail.webp (from Banner Image Module Introduction.jfif; WebP display copy)
+
+ROGAN ART
+- public/images/rogan/hand.jpg (from 1_ca107a6f-487c-4cda-ab24-7e7a7822b17b.jpg)
+- public/images/rogan/bird.webp (from RK46.avif; WebP display copy)
+- public/images/rogan/tree.webp (from images.jfif; WebP display copy)
+
+BASTAR DHOKRA
+- public/images/dhokra/swan.webp (from bastar-dhokra-swan-art-gitagged-6.jpg; WebP display copy)
+- public/images/dhokra/vessels.jpg (from images.jfif)
+
+KASHMIR PASHMINA
+- public/images/pashmina/draped.webp (from Y1844_2_x1920_b337506d-b496-48ab-8b01-a80b45c33497.webp)
+- public/images/pashmina/ivory.webp (from maroon-pashmina-shawl-with-multicolor-kashmiri-embroidery.webp; WebP display copy)
+
+BIDRIWARE AND JAIPUR BLUE POTTERY
+- public/images/editorial/crafts/bidriware-museum.webp — Siddharth0365, Wikimedia Commons, CC BY-SA 3.0 (WebP display copy). Full source and license links: public/images/editorial/ATTRIBUTION.md
+- public/images/editorial/crafts/blue-pottery-jaipur.webp — Atcelsius, Wikimedia Commons, CC BY-SA 4.0 (WebP display copy). Full source and license links: public/images/editorial/ATTRIBUTION.md
+
+The museum-context opening and closing images are also credited in public/images/editorial/ATTRIBUTION.md and in the website Sources panel.
