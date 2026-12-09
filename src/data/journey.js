@@ -1,6 +1,8 @@
 // Researched craft stories, verified facts, editorial museum imagery, and attribution notes
 // grounded in docs/craft-page-copy.txt and public/images/editorial/ATTRIBUTION.md.
 
+const withBase = (path) => `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
+
 export const BRAND_COPY = {
   name: 'Virasat',
   descriptor: 'A museum of living craft'
@@ -14,7 +16,7 @@ export const OPENING_SCENE = {
   actionLabel: 'Begin the journey',
   scrollCue: 'SCROLL TO FOLLOW THE STORY',
   image: {
-    src: '/images/editorial/sahasra-devata-crafts-museum.webp',
+    src: withBase('images/editorial/sahasra-devata-crafts-museum.webp'),
     alt: 'Polychrome Sahasra Devata sculpture framed inside an arched halo at the National Crafts Museum in New Delhi',
     caption: 'Sahasra Devata, displayed at the National Crafts Museum, New Delhi.',
     ratio: '3 / 4',
@@ -30,7 +32,7 @@ export const TRANSITION_SCENE = {
 
 export const MUSEUM_GALLERY_CONTEXT = {
   image: {
-    src: '/images/editorial/national-crafts-museum-bronze-lamps.webp',
+    src: withBase('images/editorial/national-crafts-museum-bronze-lamps.webp'),
     alt: 'Multi-tiered cast bronze lamps and incense burners displayed beside framed textile art at the National Crafts Museum in New Delhi',
     caption: 'Bronze lamps and incense burners in the National Crafts Museum, New Delhi.',
     ratio: '3 / 2',
@@ -71,7 +73,7 @@ export const CRAFTS = [
       'Historical accounts include royal-patronage legends alongside documented Gujarat and Southeast Asian trade.',
     samplePiece: 'Double-ikat silk weave (illustrative study)',
     image: {
-      src: '/images/patola/red-patola.jpg',
+      src: withBase('images/patola/red-patola.jpg'),
       alt: 'Red double-ikat Patan Patola silk textile draped over a wooden bench',
       caption: 'Double-ikat silk textile woven in the Patan Patola tradition.',
       ratio: '1 / 1',
@@ -79,14 +81,14 @@ export const CRAFTS = [
     },
     lookClosely: [
       {
-        src: '/images/patola/loom.webp',
+        src: withBase('images/patola/loom.webp'),
         alt: 'A Salvi weaver in Patan aligning red double-ikat silk warp and weft threads on a wooden loom',
         caption: 'Aligning dyed warp and weft threads directly on the Patan loom.',
         ratio: '3 / 2',
         position: '60% 38%'
       },
       {
-        src: '/images/patola/purple-patola.jpg',
+        src: withBase('images/patola/purple-patola.jpg'),
         alt: 'Purple and rose geometric double-ikat Patan Patola silk cloth',
         caption: 'Intersecting warp and weft geometry visible across the cloth surface.',
         ratio: '4 / 5',
@@ -133,7 +135,7 @@ export const CRAFTS = [
       'Spellings of the shawl vary across sources (including puthkuli and pootkhullzhy); motif meanings belong to Toda community knowledge.',
     samplePiece: 'Counted-thread puthkuli shawl (illustrative study)',
     image: {
-      src: '/images/toda/stole.avif',
+      src: withBase('images/toda/stole.avif'),
       alt: 'Woman draped in a pale puthkuli shawl bordered with red and black Toda embroidery',
       caption: 'A pale puthkuli shawl worked with red and black counted-thread bands.',
       ratio: '1 / 1',
@@ -141,7 +143,7 @@ export const CRAFTS = [
     },
     lookClosely: [
       {
-        src: '/images/toda/detail.jpg',
+        src: withBase('images/toda/detail.jpg'),
         alt: 'Close-up of red and black geometric Toda embroidery stitches counted on white cotton cloth',
         caption: 'Counted stitches forming raised red and black bands that read from both faces.',
         ratio: '16 / 10',
@@ -192,7 +194,7 @@ export const CRAFTS = [
       'Cloth sizes and making durations vary across examples rather than following a single fixed timetable.',
     samplePiece: 'Do-rukha silk embroidered rumal (illustrative study)',
     image: {
-      src: '/images/chamba/full.webp',
+      src: withBase('images/chamba/full.webp'),
       alt: 'Full square Chamba Rumal embroidered with figures, floral borders, and scenes in silk thread',
       caption: 'Square Chamba Rumal worked with silk figures and floral borders.',
       ratio: '1 / 1',
@@ -200,7 +202,7 @@ export const CRAFTS = [
     },
     lookClosely: [
       {
-        src: '/images/chamba/detail.webp',
+        src: withBase('images/chamba/detail.webp'),
         alt: 'Close view of silk-embroidered figures beneath a branching tree on muslin cloth',
         caption: 'Embroidered figures and foliage connected with regional Pahari pictorial traditions.',
         ratio: '16 / 10',
@@ -243,7 +245,7 @@ export const CRAFTS = [
       'Oil mixtures and folding methods vary by maker; not every composition uses a folded mirror transfer.',
     samplePiece: 'Castor-oil stylus textile panel (illustrative study)',
     image: {
-      src: '/images/rogan/hand.jpg',
+      src: withBase('images/rogan/hand.jpg'),
       alt: 'Close-up of a Rogan artist using a metal stylus to lay fine raised lines of pigment onto dark cloth',
       caption: 'Drawing pigment thickened in castor oil across dark cloth with a metal stylus.',
       ratio: '3 / 2',
@@ -251,14 +253,14 @@ export const CRAFTS = [
     },
     lookClosely: [
       {
-        src: '/images/rogan/bird.webp',
+        src: withBase('images/rogan/bird.webp'),
         alt: 'Rogan painting of a yellow and green bird surrounded by curling foliage on black cloth',
         caption: 'Raised foliage and bird lines resting over dark cloth.',
         ratio: '1 / 1',
         position: 'center center'
       },
       {
-        src: '/images/rogan/tree.webp',
+        src: withBase('images/rogan/tree.webp'),
         alt: 'Symmetrical red-ground Rogan tree painting built from fine raised lines',
         caption: 'Symmetrical tree design created by transferring one half across the fold.',
         ratio: '1 / 1',
@@ -305,7 +307,7 @@ export const CRAFTS = [
       'Dhokra spans multiple regions across India; clay, wax, and alloy recipes vary by region and workshop.',
     samplePiece: 'Lost-wax cast metal figure (illustrative study)',
     image: {
-      src: '/images/dhokra/swan.webp',
+      src: withBase('images/dhokra/swan.webp'),
       alt: 'Cast metal Bastar Dhokra swan figure showing coiled wax-strand surface textures',
       caption: 'Cast metal swan figure showing coiled strand textures from lost-wax casting.',
       ratio: '1 / 1',
@@ -313,7 +315,7 @@ export const CRAFTS = [
     },
     lookClosely: [
       {
-        src: '/images/dhokra/vessels.jpg',
+        src: withBase('images/dhokra/vessels.jpg'),
         alt: 'Pair of Bastar Dhokra cast metal vessels with fine beaded surface textures',
         caption: 'Cast vessels carrying the textured path of hand-worked wax strands.',
         ratio: '3 / 2',
@@ -360,7 +362,7 @@ export const CRAFTS = [
       'Official GI records distinguish Pashmina Wool of Ladakh from Kashmir Pashmina; fibre origin and weaving stages involve distinct regions and makers.',
     samplePiece: 'Handwoven Changthangi wool shawl (illustrative study)',
     image: {
-      src: '/images/pashmina/draped.webp',
+      src: withBase('images/pashmina/draped.webp'),
       alt: 'Dark-bordered paisley Kashmir Pashmina shawl draped on a wooden form',
       caption: 'Woven paisley-bordered Pashmina shawl showing fine draped weight.',
       ratio: '4 / 5',
@@ -368,7 +370,7 @@ export const CRAFTS = [
     },
     lookClosely: [
       {
-        src: '/images/pashmina/ivory.webp',
+        src: withBase('images/pashmina/ivory.webp'),
         alt: 'Natural ivory Kashmir Pashmina shawl with delicate floral embroidery draped on a wooden form',
         caption: 'Soft natural wool ground finished with fine floral needlework.',
         ratio: '4 / 5',
@@ -419,7 +421,7 @@ export const CRAFTS = [
       'Exact finishing recipes, soil claims, and historical origins belong to layered accounts and should be verified against official records.',
     samplePiece: 'Silver-inlaid blackened alloy vessel (illustrative study)',
     image: {
-      src: '/images/editorial/crafts/bidriware-museum.webp',
+      src: withBase('images/editorial/crafts/bidriware-museum.webp'),
       alt: 'Dark Bidriware ewer vessel with curved spout and metallic inlay displayed inside a craft museum case',
       caption: 'A Bidriware vessel displayed in a craft museum.',
       ratio: '3 / 4',
@@ -427,7 +429,7 @@ export const CRAFTS = [
     },
     lookClosely: [
       {
-        src: '/images/editorial/crafts/bidriware-museum.webp',
+        src: withBase('images/editorial/crafts/bidriware-museum.webp'),
         alt: 'Detail crop of floral metallic inlay across the rounded dark body of the Bidriware museum vessel',
         caption: 'Detail crop showing inlaid floral medallions along the darkened metal body.',
         ratio: '4 / 3',
@@ -475,7 +477,7 @@ export const CRAFTS = [
       'Workshop recipes vary; its low-fired quartz-based body can be more fragile than conventional clay pottery.',
     samplePiece: 'Cobalt-glazed quartz vessel (illustrative study)',
     image: {
-      src: '/images/editorial/crafts/blue-pottery-jaipur.webp',
+      src: withBase('images/editorial/crafts/blue-pottery-jaipur.webp'),
       alt: 'Row of vividly painted cobalt blue, turquoise, and green Jaipur Blue Pottery vessels',
       caption: 'Blue pottery made in Jaipur, Rajasthan (cropped toward the row of vividly painted blue pottery).',
       ratio: '4 / 3',
@@ -483,7 +485,7 @@ export const CRAFTS = [
     },
     lookClosely: [
       {
-        src: '/images/editorial/crafts/blue-pottery-jaipur.webp',
+        src: withBase('images/editorial/crafts/blue-pottery-jaipur.webp'),
         alt: 'Close crop of cobalt and turquoise floral motifs painted onto glazed Jaipur Blue Pottery bottles',
         caption: 'Detail crop of hand-painted cobalt, turquoise, and copper-green floral designs.',
         ratio: '16 / 10',
